@@ -16,8 +16,8 @@ import type { NextConfig } from "next";
  */
 const nextConfig: NextConfig = {
   output: "export",
-  basePath: "/nom-du-repo",
-  assetPrefix: "/nom-du-repo",
+  basePath: "/portfolio-didier-odjougnon",
+  assetPrefix: "/portfolio-didier-odjougnon",
   images: {
     unoptimized: true,
   },
