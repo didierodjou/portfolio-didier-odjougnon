@@ -15,9 +15,9 @@ import type { NextConfig } from "next";
  *    doit alors rester à `true`.
  */
 const nextConfig: NextConfig = {
-  // output: "export",
-  // basePath: "/nom-du-repo",
-  // assetPrefix: "/nom-du-repo",
+  output: "export",
+  basePath: "/nom-du-repo",
+  assetPrefix: "/nom-du-repo",
   images: {
     unoptimized: true,
   },
