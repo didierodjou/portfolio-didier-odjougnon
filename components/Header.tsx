@@ -22,7 +22,7 @@ export default function Header() {
           href="#"
           className="font-display text-sm font-semibold tracking-wide text-slate-100"
         >
-          D.<span className="text-gradient">ODJOUGNON</span>
+         <span className="text-gradient"> D. ODJOUGNON</span>
         </a>
 
         {/* Nav desktop */}
